@@ -5,7 +5,7 @@
  * - asset-manifest.json のサイズより大きい画像を縮小する（縦横比は保つ）
  * - 拡張子に合わせて形式を変換する（.jpg なのに中身が PNG、などを直す）
  * - 透過画像の周りの余白を切り落とす（trim: true の画像。ChatGPT の出力ごとの余白の差をそろえる）
- * - PNG は透過を保ったまま圧縮する
+ * - PNG は透過を保ったまま、256色に減色して圧縮する（ディザあり。見た目はほぼ変わらず、容量は 1/5 程度になる）
  * 元の画像は scripts/.originals/ に退避する（初回のみ）。
  */
 import fs from "node:fs";
@@ -46,7 +46,7 @@ for (const [key, item] of Object.entries(manifest.items)) {
   img = img.resize(item.w, item.h, { fit: "inside", withoutEnlargement: true });
   img = wantJpg
     ? img.flatten({ background: "#000" }).jpeg({ quality: 84, mozjpeg: true })
-    : img.png({ compressionLevel: 9, palette: false });
+    : img.png({ compressionLevel: 9, palette: true, quality: 90, effort: 10, dither: 1 });
   const out = await img.toBuffer();
   fs.writeFileSync(file, out);
   const m2 = await sharp(out).metadata();

@@ -23,6 +23,7 @@ import { pushLog, setDev, showToast, useGame, type GameState, type OverlayState 
 import { assetUrl, resolveVideo } from "./assets";
 import type { BoardView } from "./BoardView";
 import { SoundManager } from "./SoundManager";
+import { setGlobalSpeed } from "./speed";
 
 type OverlayInput = OverlayState extends infer T ? (T extends unknown ? Omit<T, "id"> : never) : never;
 
@@ -128,7 +129,7 @@ export class GameController {
 
   private updateSpeed() {
     const base = this.s.turbo || this.spaceHeld ? 2.2 : 1;
-    gsap.globalTimeline.timeScale(this.hurrying ? Math.max(4, base * 2) : base);
+    setGlobalSpeed(this.hurrying ? Math.max(4, base * 2) : base);
   }
 
   /** プレイ中にスピンボタンや盤面を押したら、残りの演出を早送りする */
@@ -629,7 +630,7 @@ export class GameController {
     this.videoWaiter?.resolve();
     this.errorWaiter?.resolve(false);
     this.skipHandlers.clear();
-    gsap.globalTimeline.timeScale(1);
+    setGlobalSpeed(1);
   }
 }
 

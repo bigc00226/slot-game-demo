@@ -5,7 +5,7 @@
 
 - **架空のコインのみ**で動作します。実際のお金を賭けることはできず、換金・景品交換もできません。
 - 抽選結果は**サーバー（いまはモック）が決め**、画面はそれをそのまま再生します。画面側では当たりを計算しません。
-- 画像は仮のサンプルです。ChatGPT で作った画像に差し替える手順は [docs/image-prompts.md](docs/image-prompts.md) にあります。
+- 画像は ChatGPT で作ったもの（仮の素材）です。作り直す・差し替えるときの手順とプロンプトは [docs/image-prompts.md](docs/image-prompts.md) にあります。
 
 ---
 
@@ -52,7 +52,7 @@ npm run start
 | `npm run start` | ビルドしたものを起動 |
 | `npm run lint` | ESLint でチェック |
 | `npm run assets:optimize` | 差し替えた画像を縮小・圧縮・余白カット（[docs/image-prompts.md](docs/image-prompts.md)） |
-| `npm run assets:placeholders` | 消えている画像を仮のサンプルで作り直す（`-- --force` で全部作り直す） |
+| `npm run assets:placeholders` | 消えている画像を、図形で描いた仮のサンプルで作り直す（`-- --force` は差し替え済みの画像も上書きするので注意） |
 | `npm run simulate` | モックの抽選を大量に回して、還元率やフリースピンの出やすさを確認 |
 
 ---
