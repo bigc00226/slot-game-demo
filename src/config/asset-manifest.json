@@ -1,0 +1,40 @@
+{
+  "base": "/assets/",
+  "items": {
+    "sym_crown": { "file": "symbols/crown.png", "w": 384, "h": 384, "group": "symbol", "trim": true },
+    "sym_diamond": { "file": "symbols/diamond.png", "w": 384, "h": 384, "group": "symbol", "trim": true },
+    "sym_ruby": { "file": "symbols/ruby.png", "w": 384, "h": 384, "group": "symbol", "trim": true },
+    "sym_sapphire": { "file": "symbols/sapphire.png", "w": 384, "h": 384, "group": "symbol", "trim": true },
+    "sym_emerald": { "file": "symbols/emerald.png", "w": 384, "h": 384, "group": "symbol", "trim": true },
+    "sym_amethyst": { "file": "symbols/amethyst.png", "w": 384, "h": 384, "group": "symbol", "trim": true },
+    "sym_topaz": { "file": "symbols/topaz.png", "w": 384, "h": 384, "group": "symbol", "trim": true },
+    "sym_aquamarine": { "file": "symbols/aquamarine.png", "w": 384, "h": 384, "group": "symbol", "trim": true },
+    "sym_scatter": { "file": "symbols/scatter.png", "w": 384, "h": 384, "group": "symbol", "trim": true },
+    "sym_orb_blue": { "file": "symbols/orb_blue.png", "w": 384, "h": 384, "group": "symbol", "trim": true },
+    "sym_orb_purple": { "file": "symbols/orb_purple.png", "w": 384, "h": 384, "group": "symbol", "trim": true },
+    "sym_orb_gold": { "file": "symbols/orb_gold.png", "w": 384, "h": 384, "group": "symbol", "trim": true },
+    "fx_sparkle": { "file": "fx/sparkle.png", "w": 128, "h": 128, "group": "symbol", "trim": true },
+
+    "bg_landscape": { "file": "bg/bg_landscape.jpg", "w": 1920, "h": 1080, "group": "dom" },
+    "bg_portrait": { "file": "bg/bg_portrait.jpg", "w": 1080, "h": 1920, "group": "dom" },
+    "bg_fs_landscape": { "file": "bg/bg_fs_landscape.jpg", "w": 1920, "h": 1080, "group": "dom" },
+    "bg_fs_portrait": { "file": "bg/bg_fs_portrait.jpg", "w": 1080, "h": 1920, "group": "dom" },
+
+    "ui_logo": { "file": "ui/logo.png", "w": 1200, "h": 420, "group": "dom", "trim": true },
+    "ui_spin": { "file": "ui/btn_spin.png", "w": 320, "h": 320, "group": "dom", "trim": true },
+    "ui_plus": { "file": "ui/btn_plus.png", "w": 160, "h": 160, "group": "dom", "trim": true },
+    "ui_minus": { "file": "ui/btn_minus.png", "w": 160, "h": 160, "group": "dom", "trim": true },
+    "ui_auto": { "file": "ui/btn_auto.png", "w": 160, "h": 160, "group": "dom", "trim": true },
+    "ui_turbo": { "file": "ui/btn_turbo.png", "w": 160, "h": 160, "group": "dom", "trim": true },
+    "ui_sound_on": { "file": "ui/icon_sound_on.png", "w": 128, "h": 128, "group": "dom", "trim": true },
+    "ui_sound_off": { "file": "ui/icon_sound_off.png", "w": 128, "h": 128, "group": "dom", "trim": true },
+    "ui_info": { "file": "ui/icon_info.png", "w": 128, "h": 128, "group": "dom", "trim": true },
+    "ui_menu": { "file": "ui/icon_menu.png", "w": 128, "h": 128, "group": "dom", "trim": true },
+
+    "fx_banner_bigwin": { "file": "fx/banner_bigwin.png", "w": 1200, "h": 480, "group": "dom", "trim": true },
+    "fx_banner_megawin": { "file": "fx/banner_megawin.png", "w": 1200, "h": 480, "group": "dom", "trim": true },
+    "fx_banner_superwin": { "file": "fx/banner_superwin.png", "w": 1200, "h": 480, "group": "dom", "trim": true },
+    "fx_banner_freespins": { "file": "fx/banner_freespins.png", "w": 1200, "h": 480, "group": "dom", "trim": true },
+    "fx_banner_totalwin": { "file": "fx/banner_totalwin.png", "w": 1200, "h": 480, "group": "dom", "trim": true }
+  }
+}
